@@ -14,7 +14,6 @@ A lightweight Windows desktop app that prevents Downloads folder clutter by lett
 
 ## The Problem
 
-
 Your Downloads folder is a graveyard. PDFs you printed once, installers you ran, images you shared - they pile up endlessly. You either spend time cleaning manually or let the clutter grow until disk space runs out.
 
 ## The Solution
