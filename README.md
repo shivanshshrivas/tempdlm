@@ -6,11 +6,14 @@
 ![Release](https://img.shields.io/github/downloads/shivanshshrivas/tempdlm/total)
 ![CI](https://github.com/shivanshshrivas/tempdlm/actions/workflows/ci.yml/badge.svg)
 
-<img width="1919" height="1078" alt="Screenshot 2026-02-25 214520" src="https://github.com/user-attachments/assets/ec7802dc-485b-4d6f-b610-8e94b247b358" />
+<!-- <img width="1919" height="1078" alt="Screenshot 2026-02-25 214520" src="https://github.com/user-attachments/assets/ec7802dc-485b-4d6f-b610-8e94b247b358" /> -->
+
+https://github.com/user-attachments/assets/c9c8510b-b184-4821-bcb2-c4e2c27fcc0a
 
 A lightweight Windows desktop app that prevents Downloads folder clutter by letting you set auto-deletion timers the moment a file arrives.
 
 ## The Problem
+
 
 Your Downloads folder is a graveyard. PDFs you printed once, installers you ran, images you shared - they pile up endlessly. You either spend time cleaning manually or let the clutter grow until disk space runs out.
 
